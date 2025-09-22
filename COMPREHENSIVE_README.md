@@ -285,7 +285,7 @@ from cvmatcher import load_embeddings, match_cvs
 
 # Load embeddings
 word_embeddings, word_to_idx = load_embeddings('svd_embeddings.npz')
-embedding_dim = 20
+embedding_dim = 500
 
 # Define job and CVs
 job_description = "Senior Python developer with AI experience"
@@ -449,8 +449,8 @@ This project is provided as educational material. Feel free to use and modify as
 
 ---
 
-**Author**: Your Name
+**Author**: Tawona Tsikira
 **Version**: 1.0
-**Last Updated**: December 2024
+**Last Updated**: September 2025
 
 This documentation provides everything needed to understand, use, and extend the CV matching system. Each function is explained in detail with examples and technical implementation details.
