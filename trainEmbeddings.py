@@ -5,16 +5,19 @@ import os
 from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
 
+
 #some nltk downloads - you might need to run these once I am not completely sure which ones are necessary tho
+"""
 nltk.download('punkt_tab')
 nltk.download('punkt')
 nltk.download('stopwords')
-
+nltk.download('wordnet')
+"""
 Corpus_file = 'corpus.txt'
 EMBEDDING_FILE = 'svd_embeddings.npz'
 
 #training parameters
-embedding_dim = 20
+embedding_dim =500
 windowsize = 5
 
 import numpy as np

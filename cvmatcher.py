@@ -65,14 +65,17 @@ def match_cvs(job_description, cvs, word_to_idx, word_embeddings, embedding_dim)
 
 def main():
 
-    embedding_dim = 20 
-    job_description = "We are looking for a skilled developer with experience in python and machine learning. A background in data analysis is a plus."
+    embedding_dim = 500
+    job_description = "We are looking for a skilled developer with experience in python, java and machine learning. A background in data analysis is a plus."
 
     cvs = [
         "CV 1: I am a programmer with extensive experience in data science, including machine learning and data analysis.",
         "CV 2: Experienced javascript developer with strong front end skills.",
         "CV 3: I have skills in data analysis and business analysis.",
         "CV 4: I am a java programmer proficient in applications.",
+        "CV 5: Python developer with experience in machine learning and data analysis.",
+        "CV 6: I am a clueless beginner , i only know how to code in C ",
+        "CV 7: Best in python, java and machine learning and also data analysis.",
     ]
 
     print("Loading embeddings...")
